@@ -1,10 +1,16 @@
 jvePilot 1.0
 ============
-* Fixed the LKAS fault when shifting into park on older steering systems.
-* Brought back the cruise fixes for when Long is off. ACC won't go past your set speed.
+* Pacifica: small deadzone under 45 mph to stop the low-speed wobble.
+* Street names: download now resumes after an update or reboot instead of starting over.
+* Long: new brake hold on the Jeep to stop it inching up after a stop.
 
 Earlier
 =======
+* Fixed steering not coming on in Long without pressing set.
+* Pacifica: steering changes to stop the wobble under 45 mph.
+* comma 4: green LKAS and ACC icons.
+* Fixed the LKAS fault when shifting into park on older steering systems.
+* Brought back the cruise fixes for when Long is off. ACC won't go past your set speed.
 * Long stays on after a reboot.
 * comma 4 now has all the extra settings in Developer.
 * Optional Long mode. Turn the car off to switch it, leave ACC off, and just hit set.
